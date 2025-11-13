@@ -10,11 +10,22 @@ def test_calculate_division():
 def test_calculate_unknown_operation():
     assert calculate(5, 5, 'unknown') == "Неизвестная операция."
 
+def test_calculate_substruction():
+    assert calculate(5, 3, '-') == 2
+
+def test_calculate_multiplication():
+    assert calculate(4, 4, '*') == 16
+
+def test_calculate_division_by_zero():
+    assert calculate(5, 0, '/') == "Ошибка: Деление на ноль."
+
+def test_calculate_exponentiation():
+    assert calculate(5,2,'**') == 25
 '''
 Задача. В настоящий момент реализовано три unit-теста
 Проверяется корректность работы калькулятора для действий сложения, деления и неизвестной операции
 Необходимо, как минимум, добавить тесты для следующих операций:
 1. Вычитание
 2. Умножение
-Но будет круто, если ты сможешь придумать и добавить дополнительные тесты
+Но будет круто, если ты сможешь придумать и добавить дополнительные тесты 
 '''
